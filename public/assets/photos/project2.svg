@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="350" rx="16" fill="url(#bg2)"/>
+  <rect x="25" y="25" width="550" height="300" rx="12" fill="#06271e" stroke="#059669" stroke-width="1"/>
+  <!-- Top bar -->
+  <rect x="45" y="45" width="510" height="40" rx="6" fill="#0d4032"/>
+  <circle cx="70" cy="65" r="12" fill="#10b981"/>
+  <path d="M70 58 L70 72 M63 65 L77 65" stroke="#fff" stroke-width="2"/>
+  <text x="95" y="70" font-family="'DM Sans', sans-serif" font-weight="bold" font-size="16" fill="#a7f3d0">CareFlow Clinic EMR</text>
+  <!-- Card grid -->
+  <rect x="45" y="105" width="245" height="100" rx="8" fill="#093327"/>
+  <text x="65" y="135" font-family="monospace" font-size="13" fill="#6ee7b7">Today's Patients</text>
+  <text x="65" y="180" font-family="'DM Sans', sans-serif" font-weight="bold" font-size="34" fill="#ffffff">42</text>
+  <rect x="310" y="105" width="245" height="100" rx="8" fill="#093327"/>
+  <text x="330" y="135" font-family="monospace" font-size="13" fill="#6ee7b7">Pending Consultations</text>
+  <text x="330" y="180" font-family="'DM Sans', sans-serif" font-weight="bold" font-size="34" fill="#34d399">8</text>
+  <rect x="45" y="225" width="510" height="80" rx="8" fill="#093327"/>
+  <text x="65" y="255" font-family="monospace" font-size="13" fill="#6ee7b7">Recent EHR Activity</text>
+  <text x="65" y="282" font-family="monospace" font-size="12" fill="#cbd5e1">✓ Dr. Santos confirmed Dr. Bitun appointment [SMS Sent]</text>
+</svg>

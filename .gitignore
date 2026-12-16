@@ -1,0 +1,4 @@
+.env
+/vendor
+/database/02_Data.sql
+postman.md

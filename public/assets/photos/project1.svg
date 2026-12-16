@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="350" rx="16" fill="url(#bg1)"/>
+  <rect x="25" y="25" width="550" height="35" rx="8" fill="#1e293b"/>
+  <circle cx="50" cy="42" r="6" fill="#ef4444"/>
+  <circle cx="70" cy="42" r="6" fill="#eab308"/>
+  <circle cx="90" cy="42" r="6" fill="#22c55e"/>
+  <text x="300" y="48" font-family="monospace" font-size="12" fill="#94a3b8" text-anchor="middle">api.portfolio.local/v1</text>
+  <!-- Window Body -->
+  <rect x="25" y="75" width="550" height="250" rx="8" fill="#090d16" stroke="#334155" stroke-width="1"/>
+  <text x="50" y="115" font-family="monospace" font-size="16" fill="#38bdf8">GET /api/portfolio HTTP/1.1</text>
+  <text x="50" y="145" font-family="monospace" font-size="14" fill="#a3e635">Host: localhost:8000</text>
+  <text x="50" y="175" font-family="monospace" font-size="14" fill="#64748b">Accept: application/json</text>
+  <line x1="50" y1="195" x2="550" y2="195" stroke="#334155" stroke-dasharray="4,4"/>
+  <text x="50" y="230" font-family="monospace" font-size="15" fill="#facc15">HTTP/1.1 200 OK  [Latency: 4.2ms]</text>
+  <text x="50" y="260" font-family="monospace" font-size="13" fill="#cbd5e1">{ "success": true, "author": "Alely Bitun", "status": "200" }</text>
+</svg>

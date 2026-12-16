@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+    --black: #0a0a0a;
+    --parchment: #f0ede6;
+
+    /* Brand palette */
+    --palette-deep: #1d356d;
+    --palette-violet: #52366f;
+    --palette-plum: #86396e;
+    --palette-rose: #c23e73;
+    --accent-gradient: linear-gradient(135deg, #1d356d 0%, #52366f 34%, #86396e 67%, #c23e73 100%);
+
+    --acid: var(--palette-rose);
+    --acid-hover: #d3548a;
+    --grey-mid: #6b6b6b;
+    --grey-dim: #2a2a2a;
+    --grey-border: #1e1e1e;
+    --white: #fff;
+    --background-color: #0a0a0aeb;
+    --main-red: var(--palette-plum);
+    --main-blue: var(--palette-deep);
+    --secondary-color: var(--palette-violet);
+    --accent-color: var(--palette-rose);
+    --first-gradient: linear-gradient(to right, var(--main-red), var(--main-blue));
+    --font-display: "Bebas Neue", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-mono: "DM Mono", monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--black);
+    color: var(--parchment);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+/* Global polish */
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background: var(--acid);
+    color: #fff;
+}
+
+a {
+    color: inherit;
+}
+
+/* Offset anchors for fixed navbar */
+section[id] {
+    scroll-margin-top: 90px;
+}
+
+/* Shared admin/dashboard page topbar */
+.page-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: -0.5rem;
+}
+
+.page-back-link {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #8a8a85;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.page-back-link:hover {
+    color: var(--acid);
+    transform: translateX(-2px);
+}
+
+.page-topbar__label {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #666;
+    padding: 0.35rem 0.7rem;
+    border: 1px solid #252525;
+    border-radius: 2px;
+    background: #111;
+}
